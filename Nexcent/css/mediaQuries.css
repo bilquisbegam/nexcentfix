@@ -1,0 +1,416 @@
+/************************
+mediaQuries at 1400px 
+************************/
+
+@media screen and (max-width: 1400px) {}
+
+/**********************
+mediaQuries at 1200px 
+*********************/
+
+@media screen and (max-width: 1200px) {
+  .col-14 {
+    width: 50%;
+  }
+
+  .col-o4 {
+    width: 100%;
+  }
+
+  .market-wrp>.row {
+    justify-content: center;
+  }
+
+  .market-card>.market-img {
+    margin: 0 auto;
+  }
+
+  /* .market-card > .cards {
+    left:88px;
+  } */
+}
+
+/*************************
+ mediaQuries at 1024p
+ ********************** */
+
+@media screen and (max-width: 1024px) {
+
+  /*-------------- 
+    header-section 
+    ---------------*/
+
+  .nav-link {
+    margin-right: 20px;
+  }
+}
+
+/********************* 
+mediaQuries at 992px 
+**********************/
+
+@media screen and (max-width: 992px) {
+  /*------------- 
+    common-section 
+    --------------*/
+
+  .col-17 {
+    width: 25%;
+  }
+
+  .col-7 {
+    width: 33.33%;
+  }
+
+  .col-40 {
+    width: 100%;
+  }
+
+  .col-14 {
+    width: 100%;
+  }
+
+  .col-4 {
+    width: 50%;
+  }
+
+  .col-80 {
+    width: 100%;
+  }
+
+  .col-50 {
+    width: 100%;
+  }
+
+  .col-25 {
+    width: 50%;
+  }
+
+  .col-4 {
+    width: 100%;
+  }
+
+  .col-2 {
+    width: 50%;
+  }
+
+  .tittle-one {
+    font-size: 44px;
+  }
+
+  /*----------------
+   hearer-section 
+   ---------------*/
+
+
+  .navbar-collapse {
+    display: none;
+  }
+
+  /*-------------
+   brand-section 
+   -----------------*/
+
+  .navbar-toggler {
+    display: block;
+    margin-left: auto;
+  }
+
+
+  .brand-wrp>.row>.col-17>.brand-img {
+    margin: 0 auto;
+  }
+
+
+
+  /*-------------- 
+    banner-section 
+    ----------------*/
+
+  .banner-wrp>.row {
+    flex-direction: column-reverse;
+  }
+
+  .banner-wrp>.row>.col-40>.banner-img {
+    margin: 0 auto;
+  }
+
+  .banner-wrp>.row>.col-80>.banner-cntn {
+    max-width: 100%;
+
+    margin: 0 auto;
+  }
+
+  .banner-cntn {
+    text-align: center;
+  }
+
+  /*------------
+     os-section 
+     -----------*/
+
+  .os-card {
+    margin-bottom: 20px;
+  }
+
+  .priority {
+    width: 100%;
+  }
+
+  .os-wrp>.row>.col-4>.os-card {
+    margin: 0 auto;
+  }
+
+  /*------------ 
+    about-section 
+    --------------*/
+
+  .about-section {
+    padding-top: 20px;
+  }
+
+  .about-wrp>.row>.col-40>.about-img {
+    margin: 0 auto;
+  }
+
+  .about-wrp>.row>.col-80>.about-cntn {
+    max-width: 100%;
+  }
+
+  .about-cntn {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .design-wrp>.row>.col-40>.design-img {
+    margin: 0 auto;
+  }
+
+  .design-wrp>.row>.col-80>.design-cntn {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .cust-wrp>.row>.col-40>.cust-img {
+    margin: 0 auto;
+  }
+
+  .cust-wrp>.row>.col-80>.cust-cntn {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .market-wrp>.row>.col-40 {
+    margin: 0 auto;
+  }
+
+  /*------------- 
+  help-section 
+  -------------*/
+
+  .help-cntn>h2 {
+    max-width: 100%;
+  }
+
+  .help-cntn {
+    text-align: center;
+  }
+
+  .help-wrp {
+    margin-block: 0;
+  }
+
+  .help-wrp>.row>.col-25>.help-card {
+    margin: 0 auto 20px;
+  }
+
+
+  .navbar-collapse {
+    display: none;
+  }
+
+  .navbar-toggler {
+    display: block;
+    margin-left: auto;
+  }
+
+
+  /*------------ 
+ footer-section
+ ------------ */
+  .footer-brand {
+    max-width: 191px;
+
+    margin: 0 auto;
+  }
+
+  .footer-collapse {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .footer-collapse>ul>li,
+  .footer-hed {
+    text-align: center;
+  }
+
+  .email-sub {
+    margin: 0 auto;
+  }
+}
+
+/*********************** 
+mediaQuries at 768px 
+**********************/
+
+@media screen and (max-width: 768px) {
+  /*--------------- 
+    common-section 
+    ----------------*/
+
+  .col-17 {
+    width: 33.33%;
+  }
+
+  .tittle-one {
+    font-size: 32px;
+  }
+
+
+
+  /*--------------- 
+    brand-section 
+    -----------------*/
+
+  .prime {
+    width: 100%;
+  }
+}
+
+/*************************
+ mediaQuries at 576px
+ **************************/
+
+@media screen and (max-width: 576px) {
+  /*------------- 
+    common-section 
+    --------------*/
+
+  .col-17 {
+    width: 50%;
+  }
+
+  .col-4 {
+    width: 100%;
+  }
+
+  .tittle-one {
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 10px;
+  }
+
+  .tittle-two {
+    font-size: 24px;
+    line-height: 30px;
+    margin-bottom: 8px;
+  }
+
+  /*---------------
+     banner-section 
+     ---------------*/
+
+  .banner-section {
+    padding: 60px 0;
+  }
+
+  .banner-img>img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .banner-img {
+    max-width: 280px;
+  }
+
+  /*--------------
+     brand-section
+     -------------- */
+
+  .brand-section {
+    padding-top: 20px;
+  }
+
+  .prime {
+    width: 100%;
+  }
+
+  /*------------- 
+    os-section 
+    -------------*/
+
+  .os-card>.os-img {
+    margin-bottom: 8px;
+  }
+
+  /*--------------
+    about-section 
+    ---------------*/
+
+  .about-section {
+    padding-top: 10px;
+  }
+
+  .about-cntn {
+    margin-top: 15px;
+  }
+
+  .design-cntn {
+    margin-block: 40px;
+  }
+
+  .customer-section {
+    padding-top: 30px;
+  }
+
+  .marketing-section {
+    padding-top: 30px;
+  }
+}
+
+/**********************
+ mediaQuries at 475px 
+ **********************/
+
+@media screen and (max-width: 475px) {
+  .col-25 {
+    width: 100%;
+  }
+
+  /*----------------- 
+header-section 
+-----------------*/
+
+  .navbar-brand>a>img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .navbar-brand>a {
+    max-width: 120.49px;
+  }
+
+  /*-------------------
+ banner-section 
+ ------------------*/
+
+  .banner-btn>a {
+    padding: 12px 24px;
+  }
+
+  .help-wrp>.row>.col-25>.card-material {
+    margin: 0 auto;
+  }
+}
